@@ -13,24 +13,26 @@ FastAPI veebirakendus ettevõtete andmete pärimiseks Äriregistrist ja MTA aval
 
 ## Käivitamine lokaalselt
 
-1.Klooni repositoorium ja mine projektikausta:
+1. Klooni repositoorium:
    git clone https://github.com/taavitf/loeandmedregistritest
+
+2. Mine projektikausta:
    cd loeandmedregistritest\
 
-2.Loo ja aktiveeri virtuaalkeskkond:
-python -m venv .venv
+3. Loo ja aktiveeri virtuaalkeskkond:
+   python -m venv .venv
 
-# Windows (PowerShell):
-.venv\Scripts\Activate.ps1
+   # Windows (PowerShell):
+   .venv\Scripts\Activate.ps1
 
-# macOS / Linux:
-source .venv/bin/activate
+   # macOS / Linux:
+   source .venv/bin/activate
 
-3.Paigalda sõltuvused:
-pip install -r requirements.txt
+4. Paigalda sõltuvused:
+   pip install -r requirements.txt
 
-4.Käivita server:
-uvicorn main:app --reload
+5. Käivita server:
+   uvicorn main:app --reload
 
-5.Ava brauseris
-http://127.0.0.1:8000
+6. Ava brauseris
+   http://127.0.0.1:8000

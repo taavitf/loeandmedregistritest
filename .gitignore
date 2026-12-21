@@ -1,9 +1,16 @@
 __pycache__/
 *.py[cod]
 *$py.class
+*.egg-info/
 .venv/
 venv/
 env/
+ENV/
 .env
 *.log
+*.xlsx
+*.csv
 .DS_Store
+Thumbs.db
+.vscode/
+.idea/
