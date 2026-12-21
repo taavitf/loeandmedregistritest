@@ -697,6 +697,7 @@ VALISTATUD_MEILIDOMEENID = {
     "gmx.de",
     "gmx.net",
     "web.de",
+    "mail.ru",
     "yandex.ru",
     "yandex.com",
     "yandex.ee",
